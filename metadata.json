@@ -1,0 +1,8 @@
+{
+  "name": "Amakimning Tug'ilgan Kunlari",
+  "description": "Amakimning 48 yillik muborak tavallud ayyomlariga bag'ishlangan interaktiv tabriknoma va esdalik websayti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
